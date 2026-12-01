@@ -1,0 +1,5 @@
+PREFIX kg: <https://example.org/physkg/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?child ?parent WHERE {
+  ?child a kg:Domain ; skos:broader ?parent .
+} LIMIT 25

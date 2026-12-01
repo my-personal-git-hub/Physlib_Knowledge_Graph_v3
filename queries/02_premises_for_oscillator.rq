@@ -1,0 +1,9 @@
+PREFIX kg: <https://example.org/physkg/ontology#>
+SELECT ?source ?sourceName ?type ?target ?targetName WHERE {
+  ?source kg:leanName "energy_conservation_of_equationOfMotion" ;
+          kg:sourceModule "Physlib.ClassicalMechanics.HarmonicOscillator.Basic" ;
+          kg:leanName ?sourceName .
+  VALUES ?type {kg:usesInType kg:usesInValue}
+  ?source ?type ?target .
+  ?target kg:leanName ?targetName .
+} ORDER BY ?type ?targetName

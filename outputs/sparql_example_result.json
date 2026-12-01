@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "source": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion%40554",
+      "relation": "usesInType",
+      "target": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.EquationOfMotion%40445",
+      "target_name": "EquationOfMotion"
+    },
+    {
+      "source": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion%40554",
+      "relation": "usesInType",
+      "target": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.energy%40204",
+      "target_name": "energy"
+    },
+    {
+      "source": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion%40554",
+      "relation": "usesInValue",
+      "target": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.energy_deriv%40305",
+      "target_name": "energy_deriv"
+    },
+    {
+      "source": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion%40554",
+      "relation": "usesInValue",
+      "target": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.equationOfMotion_iff_newtons_2nd_law%40526",
+      "target_name": "equationOfMotion_iff_newtons_2nd_law"
+    },
+    {
+      "source": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion%40554",
+      "relation": "usesInValue",
+      "target": "https://example.org/physkg/89365c87/entity/Physlib.ClassicalMechanics.HarmonicOscillator.Basic%3A%3AClassicalMechanics.HarmonicOscillator.force_eq_linear%40492",
+      "target_name": "force_eq_linear"
+    }
+  ],
+  "row_count": 5,
+  "read_from": "outputs/physlib_ontology_data.ttl"
+}

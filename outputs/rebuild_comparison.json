@@ -1,0 +1,15 @@
+{
+  "comparison_method": "canonical module, namespace, declaration name, source line, typed edge",
+  "scope": "Physlib (not PhyslibAlpha or QuantumInfo)",
+  "baseline_nodes": 11258,
+  "rebuilt_nodes": 11258,
+  "baseline_edges": 27413,
+  "rebuilt_edges": 27413,
+  "same_node_set": true,
+  "same_typed_edge_set": true,
+  "baseline_only_nodes": 0,
+  "rebuilt_only_nodes": 0,
+  "baseline_only_edges": 0,
+  "rebuilt_only_edges": 0,
+  "warning": "Agreement proves reproduction of the same lexical extractor, not semantic correctness or Lean verification. Original integer IDs depend on traversal order."
+}

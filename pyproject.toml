@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physkg"
+version = "0.4.0"
+description = "Typed executable Physlib dependency graph and RDF ontology projection"
+requires-python = ">=3.11"
+dependencies = ["networkx>=3.0", "rdflib>=7.0", "matplotlib>=3.7", "pydot>=2.0"]
+
+[project.scripts]
+physkg = "physkg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,27 @@
+PHYSLIB KNOWLEDGE GRAPH - переработанная первая сдача
+====================================================
+
+1. Открыть presentation/PhysKG_физика_в_графе.pptx
+   PDF-копия: presentation/PhysKG_физика_в_графе.pdf
+2. Для интерактивной демонстрации открыть outputs/physkg_interactive.html
+3. Главный математический граф: outputs/physlib.graphml
+   RDF-онтологическая проекция: outputs/physlib_ontology_data.ttl
+4. Словарь терминов, строгая модель, функции: docs/MODEL_AND_METHOD.md
+5. Устное выступление: docs/SEMINAR_SCRIPT.md
+6. Код: src/physkg/ ; исходники Physlib (675 *.lean) в physlib/Physlib/
+
+Установка Python 3.11+:
+    python -m pip install -e .
+    python -m pip install pytest
+    pytest -q
+
+Полностью повторить именно лексическое извлечение из Lean-исходников:
+    python legacy/build_graph.py
+    python scripts/verify_rebuild.py
+
+Результат сравнения: outputs/rebuild_comparison.json
+
+11 258 вершин, 27 413 типизированных рёбер Physlib.
+Все рёбра - кандидаты, НЕ проверенные компилятором Lean/JIXIA.
+Это математическая модель и инженерный прототип, не готовая семантически
+верифицированная SciLib-онтология.

@@ -1,0 +1,7 @@
+PREFIX kg: <https://example.org/physkg/ontology#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?entity ?name ?kind WHERE {
+  ?entity kg:leanName ?name ; rdf:type ?kind ; kg:sourceModule ?module .
+  FILTER(CONTAINS(STR(?module), "Physlib.ClassicalMechanics.HarmonicOscillator"))
+  FILTER(?kind != kg:Entity)
+} LIMIT 25

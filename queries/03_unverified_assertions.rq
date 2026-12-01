@@ -1,0 +1,4 @@
+PREFIX kg: <https://example.org/physkg/ontology#>
+SELECT (COUNT(?e) AS ?number) WHERE {
+  ?e a kg:DependencyAssertion ; kg:verificationStatus "candidate_lexical" .
+}

@@ -1,0 +1,16 @@
+{
+  "graph_json_sha256": "00c110898a49b5fa447ea516288c05e71879e9e6eb353ee45744142f2207f1f1",
+  "original_lean_source_sha256": "fffffbd25095621c3ac459def4356fc282314e7473cb1f2d83a6d6d0e75fb659",
+  "reference_commit": "89365c87643c000fa95262a07a9cf8498afef719",
+  "core_scope": "Physlib only",
+  "source_archive": "User provided seminar-physlib-kg.zip",
+  "original_full_dataset": "28,558 nodes / 70,116 lexical edges (3 libraries)",
+  "core_graph": "11,258 nodes / 27,413 lexical edges (Physlib)",
+  "query_focus": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic::ClassicalMechanics.HarmonicOscillator.energy_conservation_of_equationOfMotion@554",
+  "query_1hop_reachable": 6,
+  "query_2hop_reachable": 15,
+  "query_2hop_induced_edges": 29,
+  "lean_compilation": "not performed",
+  "evidence_type": "static lexical candidates",
+  "jixia": "not run"
+}

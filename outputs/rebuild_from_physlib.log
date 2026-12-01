@@ -1,0 +1,154 @@
+fatal: not a git repository (or any of the parent directories): .git
+{
+  "commit": "",
+  "files": 675,
+  "statements": 11258,
+  "edges": 27413,
+  "domains": 193,
+  "kinds": {
+    "lemma": 8055,
+    "def": 2175,
+    "instance": 614,
+    "abbrev": 167,
+    "structure": 147,
+    "theorem": 62,
+    "class": 20,
+    "inductive": 17,
+    "axiom": 1
+  },
+  "by_library": {
+    "Physlib": 11258
+  },
+  "edge_roles": {
+    "usesInValue": 14678,
+    "usesInType": 12735
+  },
+  "case": {
+    "name": "energy_conservation_of_equationOfMotion",
+    "kind": "lemma",
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+    "area": "ClassicalMechanics",
+    "domain": "Physlib.ClassicalMechanics.HarmonicOscillator",
+    "namespace": "ClassicalMechanics.HarmonicOscillator",
+    "doc": "",
+    "line": 554,
+    "edges": [
+      {
+        "role": "usesInType",
+        "name": "EquationOfMotion",
+        "kind": "def",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      },
+      {
+        "role": "usesInType",
+        "name": "energy",
+        "kind": "def",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      },
+      {
+        "role": "usesInValue",
+        "name": "equationOfMotion_iff_newtons_2nd_law",
+        "kind": "lemma",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      },
+      {
+        "role": "usesInValue",
+        "name": "energy_deriv",
+        "kind": "lemma",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      },
+      {
+        "role": "usesInValue",
+        "name": "force_eq_linear",
+        "kind": "lemma",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      }
+    ]
+  },
+  "hubs": [
+    {
+      "name": "GaugeGroupI",
+      "kind": "abbrev",
+      "area": "Particles",
+      "library": "Physlib",
+      "inbound": 107
+    },
+    {
+      "name": "Time",
+      "kind": "structure",
+      "area": "SpaceAndTime",
+      "library": "Physlib",
+      "inbound": 100
+    },
+    {
+      "name": "Temperature",
+      "kind": "structure",
+      "area": "Thermodynamics",
+      "library": "Physlib",
+      "inbound": 97
+    },
+    {
+      "name": "Charges",
+      "kind": "def",
+      "area": "QFT",
+      "library": "Physlib",
+      "inbound": 94
+    },
+    {
+      "name": "IsDistBounded",
+      "kind": "def",
+      "area": "SpaceAndTime",
+      "library": "Physlib",
+      "inbound": 92
+    },
+    {
+      "name": "Vector",
+      "kind": "def",
+      "area": "Relativity",
+      "library": "Physlib",
+      "inbound": 84
+    },
+    {
+      "name": "ElectromagneticPotential",
+      "kind": "structure",
+      "area": "Electromagnetism",
+      "library": "Physlib",
+      "inbound": 84
+    },
+    {
+      "name": "RightHandedWeyl",
+      "kind": "structure",
+      "area": "Relativity",
+      "library": "Physlib",
+      "inbound": 81
+    },
+    {
+      "name": "LTMCTDimensionBase",
+      "kind": "inductive",
+      "area": "Units",
+      "library": "Physlib",
+      "inbound": 79
+    },
+    {
+      "name": "LeftHandedWeyl",
+      "kind": "structure",
+      "area": "Relativity",
+      "library": "Physlib",
+      "inbound": 79
+    },
+    {
+      "name": "WithDim",
+      "kind": "structure",
+      "area": "Units",
+      "library": "Physlib",
+      "inbound": 77
+    },
+    {
+      "name": "Dimension",
+      "kind": "structure",
+      "area": "Units",
+      "library": "Physlib",
+      "inbound": 76
+    }
+  ]
+}

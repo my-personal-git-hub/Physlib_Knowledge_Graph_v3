@@ -1,0 +1,96 @@
+@prefix kg: <https://example.org/physkg/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+kg:Abbreviation a owl:Class ;
+    rdfs:subClassOf kg:Entity .
+
+kg:Axiom a owl:Class ;
+    rdfs:subClassOf kg:Statement .
+
+kg:Definition a owl:Class ;
+    rdfs:subClassOf kg:Entity .
+
+kg:DependencyAssertion a owl:Class .
+
+kg:Inductive a owl:Class ;
+    rdfs:subClassOf kg:Entity .
+
+kg:Instance a owl:Class ;
+    rdfs:subClassOf kg:Entity .
+
+kg:LeanClass a owl:Class ;
+    rdfs:subClassOf kg:Entity .
+
+kg:Lemma a owl:Class ;
+    rdfs:subClassOf kg:Statement .
+
+kg:SourceResource a owl:Class .
+
+kg:Structure a owl:Class ;
+    rdfs:subClassOf kg:Entity .
+
+kg:Theorem a owl:Class ;
+    rdfs:subClassOf kg:Statement .
+
+kg:assertedBy a owl:ObjectProperty .
+
+kg:assertionId a owl:DatatypeProperty .
+
+kg:assertionRelation a owl:ObjectProperty .
+
+kg:assertionSource a owl:ObjectProperty .
+
+kg:assertionTarget a owl:ObjectProperty .
+
+kg:documentation a owl:DatatypeProperty .
+
+kg:extractionMethod a owl:DatatypeProperty .
+
+kg:fullyQualifiedName a owl:DatatypeProperty .
+
+kg:hasRepresentation a owl:ObjectProperty ;
+    rdfs:range kg:Representation .
+
+kg:leanName a owl:DatatypeProperty .
+
+kg:sourceArea a owl:DatatypeProperty .
+
+kg:sourceCommit a owl:DatatypeProperty .
+
+kg:sourceLibrary a owl:DatatypeProperty .
+
+kg:sourceLine a owl:DatatypeProperty .
+
+kg:sourceModule a owl:DatatypeProperty .
+
+kg:sourceResource a owl:ObjectProperty .
+
+kg:sourceUrl a owl:DatatypeProperty .
+
+kg:studiedIn a owl:ObjectProperty ;
+    rdfs:domain kg:Entity ;
+    rdfs:range kg:Domain .
+
+kg:usesInType a owl:ObjectProperty ;
+    rdfs:comment "Candidate lexical reference in the declaration type/signature; not elaborator-verified" ;
+    rdfs:domain kg:Entity ;
+    rdfs:range kg:Entity .
+
+kg:usesInValue a owl:ObjectProperty ;
+    rdfs:comment "Candidate lexical reference in declaration body/proof; not elaborator-verified" ;
+    rdfs:domain kg:Entity ;
+    rdfs:range kg:Entity .
+
+kg:verificationStatus a owl:DatatypeProperty .
+
+kg:Domain a owl:Class ;
+    rdfs:comment "Path-derived subject grouping; no scientific topic classifier was run" .
+
+kg:Representation a owl:Class .
+
+kg:Statement a owl:Class ;
+    rdfs:subClassOf kg:Entity .
+
+kg:Entity a owl:Class .
+

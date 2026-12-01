@@ -1,0 +1,331 @@
+{
+  "source": "https://github.com/leanprover-community/physlib",
+  "commit": "",
+  "files": 675,
+  "statements": 11258,
+  "edges": 27413,
+  "domains": 193,
+  "kinds": {
+    "lemma": 8055,
+    "def": 2175,
+    "instance": 614,
+    "abbrev": 167,
+    "structure": 147,
+    "theorem": 62,
+    "class": 20,
+    "inductive": 17,
+    "axiom": 1
+  },
+  "by_library": {
+    "Physlib": 11258
+  },
+  "physlib_areas": {
+    "Relativity": 2117,
+    "QFT": 1485,
+    "Particles": 1393,
+    "SpaceAndTime": 1127,
+    "QuantumMechanics": 1103,
+    "Mathematics": 1067,
+    "ClassicalMechanics": 699,
+    "Units": 475,
+    "Electromagnetism": 446,
+    "ProbabilisticTheory": 290,
+    "StringTheory": 257,
+    "StatisticalMechanics": 218,
+    "CondensedMatter": 193,
+    "Cosmology": 152,
+    "Meta": 93,
+    "FluidDynamics": 49,
+    "Thermodynamics": 40,
+    "ClassicalFieldTheory": 38,
+    "Optics": 16
+  },
+  "physlib_kinds": {
+    "lemma": 8055,
+    "def": 2175,
+    "instance": 614,
+    "abbrev": 167,
+    "structure": 147,
+    "theorem": 62,
+    "class": 20,
+    "inductive": 17,
+    "axiom": 1
+  },
+  "edge_roles": {
+    "usesInValue": 14678,
+    "usesInType": 12735
+  },
+  "out_degree_hist": {
+    "0": 1800,
+    "1": 2538,
+    "2": 2621,
+    "3": 1636,
+    "4": 1091,
+    "5": 637,
+    "6": 375,
+    "7": 221,
+    "8": 121,
+    "9": 85,
+    "10": 38,
+    "11": 29,
+    "12": 25,
+    "13": 9,
+    "14": 9,
+    "15": 6,
+    "16": 8,
+    "17": 2,
+    "19": 1,
+    "20": 1,
+    "21": 3,
+    "22": 1,
+    "28": 1
+  },
+  "area_import_edges": {
+    "Electromagnetism→SpaceAndTime": 15,
+    "ClassicalMechanics→SpaceAndTime": 14,
+    "ClassicalMechanics→Mathematics": 13,
+    "FluidDynamics→SpaceAndTime": 11,
+    "QuantumMechanics→Mathematics": 11,
+    "QuantumMechanics→Meta": 11,
+    "SpaceAndTime→Relativity": 8,
+    "ClassicalMechanics→Meta": 7,
+    "QFT→Mathematics": 7,
+    "Relativity→Mathematics": 7,
+    "Relativity→Meta": 7,
+    "Particles→QFT": 6,
+    "Particles→Relativity": 6,
+    "QuantumMechanics→SpaceAndTime": 5,
+    "SpaceAndTime→Mathematics": 5,
+    "Particles→Meta": 4,
+    "StringTheory→Particles": 4,
+    "Electromagnetism→Mathematics": 3,
+    "Cosmology→Meta": 3,
+    "Units→SpaceAndTime": 2,
+    "Units→Relativity": 2,
+    "QuantumMechanics→Relativity": 2,
+    "ClassicalMechanics→Units": 2,
+    "QFT→Meta": 2,
+    "Mathematics→SpaceAndTime": 2,
+    "SpaceAndTime→Units": 2,
+    "Units→ClassicalMechanics": 1,
+    "Units→Electromagnetism": 1,
+    "Units→Thermodynamics": 1,
+    "Units→Meta": 1,
+    "Units→QuantumMechanics": 1,
+    "Units→StatisticalMechanics": 1,
+    "Relativity→Units": 1,
+    "Optics→Units": 1,
+    "StatisticalMechanics→Units": 1,
+    "QuantumMechanics→Thermodynamics": 1,
+    "QuantumMechanics→Optics": 1,
+    "CondensedMatter→QuantumMechanics": 1,
+    "ClassicalFieldTheory→Mathematics": 1,
+    "ClassicalFieldTheory→Meta": 1
+  },
+  "area_nodes": {
+    "Relativity": 2117,
+    "QFT": 1485,
+    "Particles": 1393,
+    "SpaceAndTime": 1127,
+    "QuantumMechanics": 1103,
+    "Mathematics": 1067,
+    "ClassicalMechanics": 699,
+    "Units": 475,
+    "Electromagnetism": 446,
+    "ProbabilisticTheory": 290,
+    "StringTheory": 257,
+    "StatisticalMechanics": 218,
+    "CondensedMatter": 193,
+    "Cosmology": 152,
+    "Meta": 93,
+    "FluidDynamics": 49,
+    "Thermodynamics": 40,
+    "ClassicalFieldTheory": 38,
+    "Optics": 16
+  },
+  "mathlib_import_lines": 385,
+  "internal_import_lines": 1602,
+  "index_modules": 1,
+  "case": {
+    "name": "energy_conservation_of_equationOfMotion",
+    "kind": "lemma",
+    "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic",
+    "area": "ClassicalMechanics",
+    "domain": "Physlib.ClassicalMechanics.HarmonicOscillator",
+    "namespace": "ClassicalMechanics.HarmonicOscillator",
+    "doc": "",
+    "line": 554,
+    "edges": [
+      {
+        "role": "usesInType",
+        "name": "EquationOfMotion",
+        "kind": "def",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      },
+      {
+        "role": "usesInType",
+        "name": "energy",
+        "kind": "def",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      },
+      {
+        "role": "usesInValue",
+        "name": "equationOfMotion_iff_newtons_2nd_law",
+        "kind": "lemma",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      },
+      {
+        "role": "usesInValue",
+        "name": "energy_deriv",
+        "kind": "lemma",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      },
+      {
+        "role": "usesInValue",
+        "name": "force_eq_linear",
+        "kind": "lemma",
+        "module": "Physlib.ClassicalMechanics.HarmonicOscillator.Basic"
+      }
+    ]
+  },
+  "hubs": [
+    {
+      "name": "GaugeGroupI",
+      "kind": "abbrev",
+      "area": "Particles",
+      "library": "Physlib",
+      "inbound": 107
+    },
+    {
+      "name": "Time",
+      "kind": "structure",
+      "area": "SpaceAndTime",
+      "library": "Physlib",
+      "inbound": 100
+    },
+    {
+      "name": "Temperature",
+      "kind": "structure",
+      "area": "Thermodynamics",
+      "library": "Physlib",
+      "inbound": 97
+    },
+    {
+      "name": "Charges",
+      "kind": "def",
+      "area": "QFT",
+      "library": "Physlib",
+      "inbound": 94
+    },
+    {
+      "name": "IsDistBounded",
+      "kind": "def",
+      "area": "SpaceAndTime",
+      "library": "Physlib",
+      "inbound": 92
+    },
+    {
+      "name": "Vector",
+      "kind": "def",
+      "area": "Relativity",
+      "library": "Physlib",
+      "inbound": 84
+    },
+    {
+      "name": "ElectromagneticPotential",
+      "kind": "structure",
+      "area": "Electromagnetism",
+      "library": "Physlib",
+      "inbound": 84
+    },
+    {
+      "name": "RightHandedWeyl",
+      "kind": "structure",
+      "area": "Relativity",
+      "library": "Physlib",
+      "inbound": 81
+    },
+    {
+      "name": "LTMCTDimensionBase",
+      "kind": "inductive",
+      "area": "Units",
+      "library": "Physlib",
+      "inbound": 79
+    },
+    {
+      "name": "LeftHandedWeyl",
+      "kind": "structure",
+      "area": "Relativity",
+      "library": "Physlib",
+      "inbound": 79
+    },
+    {
+      "name": "WithDim",
+      "kind": "structure",
+      "area": "Units",
+      "library": "Physlib",
+      "inbound": 77
+    },
+    {
+      "name": "Dimension",
+      "kind": "structure",
+      "area": "Units",
+      "library": "Physlib",
+      "inbound": 76
+    }
+  ],
+  "physlib_concepts": [
+    {
+      "name": "GaugeGroupI",
+      "kind": "abbrev",
+      "area": "Particles",
+      "inbound": 107
+    },
+    {
+      "name": "Time",
+      "kind": "structure",
+      "area": "SpaceAndTime",
+      "inbound": 100
+    },
+    {
+      "name": "Temperature",
+      "kind": "structure",
+      "area": "Thermodynamics",
+      "inbound": 97
+    },
+    {
+      "name": "Charges",
+      "kind": "def",
+      "area": "QFT",
+      "inbound": 94
+    },
+    {
+      "name": "IsDistBounded",
+      "kind": "def",
+      "area": "SpaceAndTime",
+      "inbound": 92
+    },
+    {
+      "name": "Vector",
+      "kind": "def",
+      "area": "Relativity",
+      "inbound": 84
+    },
+    {
+      "name": "ElectromagneticPotential",
+      "kind": "structure",
+      "area": "Electromagnetism",
+      "inbound": 84
+    },
+    {
+      "name": "RightHandedWeyl",
+      "kind": "structure",
+      "area": "Relativity",
+      "inbound": 81
+    }
+  ],
+  "physlib_domains": 193,
+  "physlib_edges": 27413,
+  "named_statements": 10767,
+  "with_doc": 5253
+}

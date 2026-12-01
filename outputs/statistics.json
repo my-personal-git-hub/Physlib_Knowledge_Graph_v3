@@ -1,0 +1,27 @@
+{
+  "library": "Physlib",
+  "source_commit": "89365c87643c000fa95262a07a9cf8498afef719",
+  "extraction_method": "static_lexical_not_lean_elaborated",
+  "nodes": 11258,
+  "edges": 27413,
+  "edges_by_role": {
+    "usesInType": 12735,
+    "usesInValue": 14678
+  },
+  "kinds": {
+    "abbrev": 167,
+    "axiom": 1,
+    "class": 20,
+    "def": 2175,
+    "inductive": 17,
+    "instance": 614,
+    "lemma": 8055,
+    "structure": 147,
+    "theorem": 62
+  },
+  "connected_nodes": 10500,
+  "isolated_nodes": 758,
+  "modules": 646,
+  "top_level_areas": 19,
+  "note": "Counts are structural. Neither edge precision nor semantic validity was measured."
+}
